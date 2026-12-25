@@ -35,3 +35,8 @@ The relay I'm using currently is the [Panasonic AQY412SX](https://www.digikey.co
 
 This part may be freely used under the terms of the [Creative Commons License](https://creativecommons.org/licenses/by-sa/4.0/legalcode).
 
+## Write-ups
+
+I wrote about this on my blog:
+
+- [ESP32-PICO-KIT-V4 Eagle Library](https://blog.herlein.com/post/esp32-pico-v4-library/)
